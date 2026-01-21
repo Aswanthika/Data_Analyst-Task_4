@@ -1,0 +1,4 @@
+order_id,customer_name,region,product_name,total_amount
+1,Alice,East,Laptop,800
+2,Bob,West,Phone,500
+3,Charlie,East,Laptop,800
